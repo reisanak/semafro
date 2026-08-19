@@ -1,0 +1,38 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #222;
+}
+
+.semaforo {
+    background-color: #111;
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.luz {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    opacity: 0.2;
+}
+
+#vermelho.aceso {
+    background-color: red;
+    opacity: 1;
+}
+
+#amarelo.aceso {
+    background-color: yellow;
+    opacity: 1;
+}
+
+#verde.aceso {
+    background-color: green;
+    opacity: 1;
+}
